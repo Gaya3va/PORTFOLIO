@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Gayatri Akalwadi — Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a href="#home" class="logo">Gayatri<span class="accent">Akalwadi</span></a>
+      </div>
+
+      <!-- Hamburger (checkbox hack) -->
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-hidden="true"/>
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span class="hamburger"></span>
+      </label>
+
+      <nav class="site-nav" id="main-nav" role="navigation" aria-label="Main Navigation">
+        <a href="#home" class="nav-link">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Hi — I'm GAYATRI AKALWADI</h1>
+          <p class="lead">I build clean, accessible interfaces and delightful user experiences. I focus on front-end development, UI design, and performance.</p>
+          <p><a href="#contact" class="btn primary">Contact Me</a></p>
+        </div>
+        <div class="hero-card" aria-hidden="true">
+          <div class="profile-pic" role="img" aria-label="Profile placeholder">GA</div>
+          <p class="hero-stat"><strong>2+</strong> years experience</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about container">
+      <h2>About</h2>
+      <p>I enjoy turning complex problems into simple, beautiful solutions. I care about performance, accessibility, and writing maintainable code.</p>
+    </section>
+
+    <section id="skills" class="skills container">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="skill">HTML5</div>
+        <div class="skill">CSS3</div>
+        <div class="skill">Responsive Design</div>
+        <div class="skill">Accessibility (a11y)</div>
+        <div class="skill">Performance</div>
+        <div class="skill">Design Systems</div>
+        <div class="skill">Animation (CSS)</div>
+        <div class="skill">Testing</div>
+      </div>
+    </section>
+
+    <section id="contact" class="contact container">
+      <h2>Contact</h2>
+      <p>If you'd like to work together, say hello — <a class="link" href="mailto:gayatri.ise24@cmrit.ac.in">gayatri.ise24@cmrit.ac.in</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span>GayatriAkalwadi</p>
+      <div class="social">
+        <a href="#" class="social-link" aria-label="Twitter">Twitter</a>
+        <a href="#" class="social-link" aria-label="LinkedIn">LinkedIn</a>
+        <a href="#" class="social-link" aria-label="GitHub">GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+<script>
+  // small script to keep year current without changing project constraints (only 3 lines)
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
